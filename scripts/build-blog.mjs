@@ -132,12 +132,7 @@ function normalizeArticleHtml(html = "") {
   return html
     .replace(/<h1(\s[^>]*)?>/gi, "<h2$1>")
     .replace(/<\/h1>/gi, "</h2>")
-    .replace(/<th>/gi, '<th scope="col">')
-    .replace(
-      /<table>/gi,
-      '<div class="blog-table-scroll" role="region" aria-label="Article data table" tabindex="0"><table>'
-    )
-    .replace(/<\/table>/gi, "</table></div>");
+    .replace(/<th>/gi, '<th scope="col">');
 }
 
 function resetContentOutDir() {

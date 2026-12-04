@@ -121,25 +121,26 @@
 }
 
 /* Tables retain the source document's rows/columns and scroll independently. */
-.blog-content .blog-table-scroll {
+.blog-content table {
+  display: block;
   width: 100%;
+  max-width: 100%;
   margin: 1.5rem 0;
   overflow-x: auto;
   border: 1px solid #e5e7eb;
   border-radius: 0.75rem;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
   -webkit-overflow-scrolling: touch;
 }
 
-.blog-content .blog-table-scroll:focus-visible {
-  outline: 3px solid rgba(41, 49, 128, 0.3);
-  outline-offset: 3px;
+/* WordPress wraps tables in <figure class="wp-block-table">; avoid double margins. */
+.blog-content figure.wp-block-table {
+  margin: 1.5rem 0;
 }
 
-.blog-content table {
+.blog-content figure.wp-block-table table {
   margin: 0;
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.9375rem;
 }
 
 .blog-content thead th {
