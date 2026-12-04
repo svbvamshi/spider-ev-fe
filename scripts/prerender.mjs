@@ -1092,6 +1092,7 @@ const redirects = [
   { from: "/blog/charging-convenience-matters-more-than-range-india", to: `${BASE_URL}/blog/india-ev-charging-infrastructure-2026` },
   { from: "/blog/time-based-electricity-pricing-ev-owners-india", to: `${BASE_URL}/products/ac/spider-smart` },
   { from: "/blog/ev-ready-homes-india-whole-energy-decision-2026", to: `${BASE_URL}/guides/home-ev-charger-buying-guide-telangana-andhra` },
+  { from: "/blog/bess-vs-generator-india-homes-businesses", to: `${BASE_URL}/cpms-ev-charging-point-management-system` },
 ];
 
 for (const { from, to } of redirects) {

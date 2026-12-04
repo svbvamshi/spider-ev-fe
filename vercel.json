@@ -31,7 +31,8 @@
     { "source": "/blog/ev-charging-station-roi-india", "destination": "/ev-charging-station-roi-calculator", "statusCode": 301 },
     { "source": "/blog/charging-convenience-matters-more-than-range-india", "destination": "/blog/india-ev-charging-infrastructure-2026", "statusCode": 301 },
     { "source": "/blog/time-based-electricity-pricing-ev-owners-india", "destination": "/products/ac/spider-smart", "statusCode": 301 },
-    { "source": "/blog/ev-ready-homes-india-whole-energy-decision-2026", "destination": "/guides/home-ev-charger-buying-guide-telangana-andhra", "statusCode": 301 }
+    { "source": "/blog/ev-ready-homes-india-whole-energy-decision-2026", "destination": "/guides/home-ev-charger-buying-guide-telangana-andhra", "statusCode": 301 },
+    { "source": "/blog/bess-vs-generator-india-homes-businesses", "destination": "/cpms-ev-charging-point-management-system", "statusCode": 301 }
   ],
   "rewrites": [
     { "source": "/news-sitemap.xml", "destination": "/api/news-sitemap" }
